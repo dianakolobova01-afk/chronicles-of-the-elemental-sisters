@@ -1,0 +1,86 @@
+{
+  "project": "Хроники Четырёх Порогов",
+  "ritual_pool": [
+    {
+      "type": "xp",
+      "weight": 35,
+      "label": "+150 XP",
+      "description": "Прибавка опыта за точный удар.",
+      "art": "assets/rewards/01_sigrid_reward_xp.webp"
+    },
+    {
+      "type": "ticket",
+      "weight": 25,
+      "label": "Билет",
+      "description": "Дополнительная попытка ритуала.",
+      "art": "assets/rewards/01_sigrid_reward_ticket.webp"
+    },
+    {
+      "type": "whirl",
+      "weight": 15,
+      "label": "Вихрь стихии",
+      "description": "×1.5 XP на 24 часа.",
+      "art": "assets/rewards/01_sigrid_reward_whirl.webp"
+    },
+    {
+      "type": "card",
+      "weight": 12,
+      "label": "Фрагмент карты",
+      "description": "Шаг к открытию карты лидера.",
+      "art": "assets/rewards/01_sigrid_reward_card.webp"
+    },
+    {
+      "type": "chest",
+      "weight": 8,
+      "label": "Сундук",
+      "description": "Бонусный XP и ресурсы порога.",
+      "art": "assets/rewards/01_sigrid_reward_chest.webp"
+    },
+    {
+      "type": "key",
+      "weight": 5,
+      "label": "Ключ Валькирии",
+      "description": "Главный артефакт января.",
+      "art": "assets/rewards/01_sigrid_reward_key.webp"
+    }
+  ],
+  "months": [
+    {
+      "id": 1,
+      "name": "Январь",
+      "element": "Air",
+      "character_name": "Сигрид Буревестница",
+      "quotes": {
+        "morning": "Ветер уже в пути — выбирай одну цель и бей точно.",
+        "delay": "Вечер уже сгущается. Один короткий шаг удержит серию и откроет путь к ритуалу.",
+        "week_summary": "Неделя удержана. Порог помнит твоё слово.",
+        "farewell": "До следующего цикла."
+      },
+      "daily_motivations": [
+        "Сделай первый шаг без сомнений.",
+        "Один чистый результат лучше десяти черновиков.",
+        "Удержи ритм даже на малом круге."
+      ],
+      "quests": [
+        {
+          "id": "jan_1",
+          "title": "Утренний порог",
+          "description": "Закрыть главную задачу дня до обеда.",
+          "xp": 100
+        },
+        {
+          "id": "jan_2",
+          "title": "Тишина ветра",
+          "description": "30 минут глубокой работы без уведомлений.",
+          "xp": 120
+        },
+        {
+          "id": "jan_3",
+          "title": "Знак Валькирии",
+          "description": "Подвести итог дня и отметить прогресс.",
+          "xp": 100
+        }
+      ]
+    }
+  ]
+}
